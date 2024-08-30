@@ -8,3 +8,4 @@
 2024-08-28 14:50:31 +0000 - Refactored code for better readability
 2024-08-30 09:10:36 +0000 - Fixed issue with file downloads
 2024-08-30 20:21:48 +0000 - Fixed typos in comments
+2024-08-30 12:35:03 +0000 - Refactored database queries
