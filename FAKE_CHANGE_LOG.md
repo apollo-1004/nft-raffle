@@ -13,3 +13,4 @@
 2024-09-02 09:13:34 +0000 - Implemented client-side pagination
 2024-09-02 08:54:29 +0000 - Updated error messages for clarity
 2024-09-02 17:52:11 +0000 - Added support for Docker deployment
+2024-09-09 19:40:25 +0000 - Refactored database queries
