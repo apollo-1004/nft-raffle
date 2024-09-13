@@ -16,3 +16,4 @@
 2024-09-09 19:40:25 +0000 - Refactored database queries
 2024-09-09 16:23:13 +0000 - Fixed issue with file downloads
 2024-09-13 11:22:49 +0000 - Resolved compatibility issues with Python 3.9
+2024-09-13 19:39:21 +0000 - Fixed memory leak issue
